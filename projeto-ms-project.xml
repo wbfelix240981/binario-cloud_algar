@@ -4,7 +4,7 @@
 <Name>Projeto Algar - BCAPI BC Billing</Name>
 <Title>Projeto Algar · BCAPI | BC Billing</Title>
 <Company>Binário Cloud</Company><Author>Wagner Bento Felix</Author>
-<CreationDate>2026-12-01T13:32:27</CreationDate><LastSaved>2026-12-01T13:32:27</LastSaved>
+<CreationDate>2026-12-01T14:02:49</CreationDate><LastSaved>2026-12-01T14:02:49</LastSaved>
 <ScheduleFromStart>1</ScheduleFromStart>
 <StartDate>2026-10-05T08:00:00</StartDate><FinishDate>2026-12-11T17:00:00</FinishDate>
 <CalendarUID>1</CalendarUID><DefaultStartTime>08:00:00</DefaultStartTime><DefaultFinishTime>17:00:00</DefaultFinishTime>
@@ -703,7 +703,8 @@ Origem: atividade definida no planejamento</Notes>
 <ExtendedAttribute><FieldID>188743737</FieldID><Value>Não iniciado</Value></ExtendedAttribute>
 <Notes>Responsável: Binário · Guilherme Lopes / Guilherme Soares
 Status no painel: Não iniciado
-Origem: atividade definida no planejamento</Notes>
+Origem: atividade definida no planejamento
+Comentário: Verificar se recursos como S3/Object Storage e outros serviços disponíveis no OpenStack estão sendo coletados e cobrados. Comparar o que a Binario consegue coletar com o que atualmente está cadastrado no portfólio/cobrança Algar.</Notes>
 </Task>
 <Task>
 <UID>42</UID><ID>42</ID><Name>Exportação de dados em CSV, PDF e Jason - Mesa_TI</Name><Type>1</Type>

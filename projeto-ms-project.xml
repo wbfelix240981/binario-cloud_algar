@@ -4,7 +4,7 @@
 <Name>Projeto Algar - BCAPI BC Billing</Name>
 <Title>Projeto Algar · BCAPI | BC Billing</Title>
 <Company>Binário Cloud</Company><Author>Wagner Bento Felix</Author>
-<CreationDate>2026-12-07T13:02:30</CreationDate><LastSaved>2026-12-07T13:02:30</LastSaved>
+<CreationDate>2026-12-07T13:32:27</CreationDate><LastSaved>2026-12-07T13:32:27</LastSaved>
 <ScheduleFromStart>1</ScheduleFromStart>
 <StartDate>2026-10-05T08:00:00</StartDate><FinishDate>2026-12-11T17:00:00</FinishDate>
 <CalendarUID>1</CalendarUID><DefaultStartTime>08:00:00</DefaultStartTime><DefaultFinishTime>17:00:00</DefaultFinishTime>
@@ -742,7 +742,7 @@ Origem: atividade definida no planejamento</Notes>
 <Start>2026-10-05T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT376H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>1</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>85</PercentComplete>
+<PercentComplete>95</PercentComplete>
 <Notes></Notes>
 </Task>
 <Task>
@@ -875,14 +875,15 @@ Origem: atividade definida no planejamento</Notes>
 <Start>2026-10-21T08:00:00</Start><Finish>2026-11-06T17:00:00</Finish>
 <Duration>PT96H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>25</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-10-21T08:00:00</ConstraintDate>
 <ActualStart>2026-10-21T08:00:00</ActualStart>
+<ActualFinish>2026-11-06T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Algar</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Algar (a definir)</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Aguardando retorno</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Algar · Algar (a definir)
-Status no painel: Aguardando retorno
+Status no painel: Concluído
 Origem: atividade definida no planejamento
 Comentário: Confirmar regras de firewall, NAT, porta 443 e acessibilidade externa do endereço produtivo.</Notes>
 </Task>
@@ -993,14 +994,15 @@ Comentário: Responsãvel: Daniel Lima Disponibilizar conectividade externa ao b
 <Start>2026-10-30T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT232H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>50</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-10-30T08:00:00</ConstraintDate>
 <ActualStart>2026-10-30T08:00:00</ActualStart>
+<ActualFinish>2026-12-11T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Binário + Algar</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Joab de Araújo Silva / Daniel Lima</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em andamento</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Binário + Algar · Joab de Araújo Silva / Daniel Lima
-Status no painel: Em andamento
+Status no painel: Concluído
 Origem: atividade definida no planejamento
 Comentário: Responsável: Daniel Lima Validar acesso via Horizon/API aos endpoints disponibilizados para Nordeste, Sul, São Paulo DR e São Paulo Staging.</Notes>
 </Task>
@@ -1064,13 +1066,15 @@ Comentário: cloudplus.ne.cloudalgar.com.br</Notes>
 <Start>2026-10-30T08:00:00</Start><Finish>2026-12-03T17:00:00</Finish>
 <Duration>PT184H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>0</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-10-30T08:00:00</ConstraintDate>
+<ActualStart>2026-10-30T08:00:00</ActualStart>
+<ActualFinish>2026-12-03T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Binário</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Joab de Araújo Silva</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Bloqueada</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Binário · Joab de Araújo Silva
-Status no painel: Bloqueada
+Status no painel: Concluído
 Origem: atividade definida no planejamento
 Comentário: cloudplus.sp.cloudalgar.com.br</Notes>
 </Task>

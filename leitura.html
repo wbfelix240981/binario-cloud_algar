@@ -822,6 +822,116 @@ const PROPOSTA = {
 const PROXIMOS_PASSOS = [];
 
 const REUNIOES = [
+ { data:'2026-12-03', titulo:'Checkpoint: Keycloak, SSO Fortaleza, Trusted Dashboard e divergência de horas', duracao:'40 min',
+   participantes:[['Diogo Lerison','binario'],['Joab de Araújo Silva','binario'],['Guilherme Soares','binario'],['Flavio Roberto Janones de Sousa','algar'],['Emerson Alexandre de Paulo','algar'],['Jessica Thais Weiss Block','algar'],['Gabriela Marchente Pacheco','algar']],
+   decisoes:[
+     ['Se a investigação confirmar perda de coleta nas VMs, recalcular o ciclo 21 antes de enviar o excedente aos clientes (ainda não foi enviado).','Algar / Binário'],
+     ['A reunião de orientação do cadastro de SKU foi reagendada para 04/12 às 9h30 (Janones e Ariel; Gabriela e Jéssica opcionais), com gravação e material por e-mail.','Diogo'],
+     ['A Matriz RACI terá reunião específica de validação com a Algar.','Diogo'],
+     ['Keycloak, SSO de Fortaleza e credenciais de banco/serviço deixam de ser bloqueios.','Algar / Binário']
+   ],
+   pontos:[
+     'Keycloak: a URL de callback do ambiente de consumo foi incluída pelo Luiz Gustavo e validada.',
+     'SSO de Fortaleza: após ajustes do Daniel, a autenticação foi validada com sucesso.',
+     'São Paulo DR e São Paulo Staging: o Daniel compartilhou as credenciais de banco e os usuários de serviço.',
+     'Calculadora e Mesa TI seguem funcionando; o Mesa TI já cobre as quatro regiões do projeto.',
+     'Trusted Dashboard: só o ambiente de staging tem as URLs; faltam as de produção das duas regiões novas e das duas legadas, incluindo São Paulo DR.',
+     'Discos/volumes: a diferença de poucas horas veio de um bug de sobrescrita corrigido em 20/10; como a correção foi feita durante o dia, ficaram algumas horas sem coleta. O problema técnico está resolvido.',
+     'VMs: o Janones mostrou exemplos do ciclo 21 com horas a menos (cerca de 681 h quando o esperado era ~744 h), em Uberlândia e São Paulo, mas não em todos os projetos.',
+     'Hipótese inicial: o agendador pode ter sido interrompido na migração POC → produção para evitar duplicidade. Causa ainda não confirmada; o Joab começou a investigar na reunião.',
+     'Pendentes: Blazon sem retorno, SKU de snapshot (coleta pronta, falta criar e mapear), exportação de dados em andamento e revisão de recursos ainda não cobrados.',
+     'Minuta contratual: o Cassio sinalizou avanço, com expectativa de conclusão nesta semana.'
+   ],
+   pendencias:[
+     ['Validar as URLs produtivas no Trusted Dashboard (incluindo São Paulo DR)','Diogo / Daniel','M1'],
+     ['Concluir a análise da divergência de horas das VMs (produção x POC) e informar causa e abrangência','Joab / Guilherme Soares','M4'],
+     ['Avaliar a recomposição do ciclo 21 depois da análise','Algar / Binário · antes do envio do excedente','M4'],
+     ['Reunião de orientação para cadastro de SKU','Diogo / Janones / Ariel · 04/12 às 9h30','M3'],
+     ['Criar e mapear o SKU de snapshot','Janones / Guilherme Soares · após a orientação','M3'],
+     ['Cobrar retorno da integração Blazon (requisitos, atividades e cronograma)','Julis / Algar','M1'],
+     ['Concluir São Paulo DR (governança/Kubernetes) e liberar o ambiente para validação','Daniel / Algar','M4'],
+     ['Evoluir a exportação de dados nos formatos pedidos para Mesa TI e BC API','Diogo / time Binário','M2'],
+     ['Consolidar a Matriz RACI e agendar validação com a Algar','Diogo / time Binário',''],
+     ['Atualizar o status da minuta contratual para o Emerson','Diogo / Cassio','']
+   ],
+   riscos:[
+     ['Horas a menos nas VMs do ciclo 21 podem afetar o faturamento de alguns clientes.','Investigação do Joab e Guilherme Soares; recalcular antes de enviar o excedente se confirmado.'],
+     ['Trusted Dashboard ainda sem as URLs de produção.','Diogo valida com o responsável pela configuração.'],
+     ['Blazon segue sem retorno após o escalonamento.','Julis cobra requisitos, atividades e prazo do lado Algar.']
+   ],
+   obs:'Registrado a partir da ata de 03/12/2026. Prioridades: divergência de horas das VMs, URLs produtivas no Trusted Dashboard, SKU de snapshot, retorno do Blazon e conclusão de São Paulo DR.'
+ },
+ { data:'2026-11-30', titulo:'Checkpoint: status para o fechamento do projeto', duracao:'19 min',
+   participantes:[['Diogo Lerison','binario'],['Joab de Araújo Silva','binario'],['Guilherme Soares','binario'],['Ariel Carvalho','binario'],['Julis Rimet Laini Oliveira','algar'],['Emerson Alexandre de Paulo','algar'],['Jessica Thais Weiss Block','algar'],['Gabriela Marchente Pacheco','algar']],
+   decisoes:[
+     ['Mantidas a meta interna de 11/12/2026 e a data final de 15/12/2026.','Algar / Binário'],
+     ['Ariel apoia o time Algar no cadastro dos SKUs das novas regiões, em reunião específica gravada de ~15 minutos com o Janones (marcada para 01/12).','Emerson / Ariel / Janones'],
+     ['Avaliar replicar os SKUs existentes para Sul e Nordeste e ajustar particularidades depois.','Diogo / time Binário'],
+     ['Se o cronograma do Blazon não for compatível com a entrega, o tema volta a ser escalado.','Julis']
+   ],
+   pontos:[
+     'Desenvolvimento da Binário avançado: calculadora disponível, página de consumo pronta e deploy com coleta ativa em Fortaleza e Porto Alegre.',
+     'As dependências restantes estão do lado Algar e de parceiros: Blazon, São Paulo DR, virada do Identity Hub, SSO de Fortaleza e cadastro de SKUs.',
+     'Blazon: o Julis escalou para o Johnny, que direcionou para a Vanessa; o cronograma deve vir nesta semana.',
+     'São Paulo DR: compromisso de conclusão em 03/12. Identity Hub: virada de São Paulo e Uberlândia em 07/12.',
+     'SSO validado em Porto Alegre; em Fortaleza ainda retornava "usuário inválido" (associação do usuário ao projeto).',
+     'Com a coleta ativa, os dados das novas regiões aparecem na página de consumo assim que os SKUs forem cadastrados no BCAP.',
+     'A URL para o Keycloak já foi enviada ao Luiz Gustavo; falta confirmar a configuração.',
+     'Divergência de duas horas nos volumes segue em análise; status contratual aguardando o jurídico.'
+   ],
+   pendencias:[
+     ['Obter o cronograma do Blazon e avaliar nova escalada','Julis / Algar · nesta semana','M1'],
+     ['Concluir a disponibilização de São Paulo DR','Daniel / Algar · 03/12','M4'],
+     ['Virada do Identity Hub de São Paulo e Uberlândia','Algar / Identity Hub · 07/12','M1'],
+     ['Corrigir o vínculo do usuário SSO de Fortaleza e retestar','Daniel / Algar + time Binário','M1'],
+     ['Reunião de cadastro de SKUs no BCAP','Emerson / Ariel / Janones · 01/12','M3'],
+     ['Verificar a replicação dos SKUs existentes para Sul e Nordeste','Diogo / time Binário','M3'],
+     ['Confirmar a inclusão da URL de consumo no Keycloak','Emerson / Luiz Gustavo','M1'],
+     ['Enviar TAP e TEP para Gabriela e Jéssica','Diogo','M0'],
+     ['Concluir a análise da divergência de horas dos volumes','Time Binário','M4']
+   ],
+   obs:'Registrado a partir da ata de 30/11/2026. Próximos marcos: 03/12 São Paulo DR · 07/12 virada do Identity Hub · 11/12 meta interna · 15/12 data final.'
+ },
+ { data:'2026-11-26', titulo:'Checkpoint: novas regiões, SSO, snapshot, BCAPI e divergência de horas', duracao:'1h43',
+   participantes:[['Diogo Lerison','binario'],['Joab de Araújo Silva','binario'],['Guilherme Soares','binario'],['Ayrton Marinho','binario'],['Daniel Prado Pereira Lima','algar'],['Flavio Roberto Janones de Sousa','algar'],['Emerson Alexandre de Paulo','algar'],['Gabriela Marchente Pacheco','algar']],
+   decisoes:[
+     ['Mantidas a meta interna de 11/12 e o limite de 15/12/2026.','Algar / Binário'],
+     ['SKU de snapshot criado no BCAP inicialmente com valor zero, para dar visibilidade ao consumo antes de cobrar.','Janones / Guilherme Soares'],
+     ['Acesso administrativo ao BCAPI segue só pela rede/VPN da Algar, sem exposição pública; usar HTTPS/443 via proxy/Traefik, já que a porta 8002 é restrita na rede corporativa.','Joab / Daniel'],
+     ['Virada do Identity Hub de São Paulo e Uberlândia mantida para 07/12/2026.','Algar']
+   ],
+   pontos:[
+     'Deploy concluído em Fortaleza e Porto Alegre: BC Data ativo, coletas realizadas e projetos carregados.',
+     'A calculadora está disponível no ambiente central e foi validada como funcional na reunião.',
+     'São Paulo DR segue bloqueado: o ambiente não tem os componentes de Kubernetes necessários; o Daniel está documentando o passo a passo e confirma a estimativa em 27/11.',
+     'SSO: o erro em Fortaleza e Porto Alegre vinha do usuário de teste estar ligado só a São Paulo e Uberlândia; o Daniel ajustou as roles na reunião.',
+     'Snapshot: a coleta precisa ler a tabela cinder_snapshots; o grant foi dado em São Paulo e Uberlândia, faltando as demais regiões e o staging.',
+     'O DNS ainda apontava para o IP antigo (.39); foi atualizado para o VIP de produção (.45).',
+     'Credenciais do BCAPI e do Mesa TI compartilhadas com Emerson e Janones.',
+     'Trusted Dashboard do Keystone só tinha o endereço de sandbox; a produção precisa do endereço de consumo com o sufixo de cada região (São Paulo DR quando estiver disponível).',
+     'Exportação em PDF e JSON para BCAP e Mesa TI prevista para a semana seguinte.',
+     'O Janones achou um cliente com duas horas a menos em todos os volumes; a Binário vai investigar se é isolado ou geral.',
+     'Compras da Algar cobrou a minuta contratual; o Diogo aciona Cassio e Ari.'
+   ],
+   pendencias:[
+     ['Confirmar a data de disponibilização de São Paulo DR','Daniel · 27/11','M4'],
+     ['Conceder o grant de leitura em cinder_snapshots nas demais regiões e no staging','Daniel','M3'],
+     ['Retestar a autenticação SSO após o ajuste das roles Sul/Nordeste','Joab / time Binário','M1'],
+     ['Incluir o link de consumo no Keycloak','Joab / Luiz Gustavo','M1'],
+     ['Finalizar o Trusted Dashboard por região','Daniel · 27/11','M1'],
+     ['Criar e disponibilizar o usuário do Mesa TI para o Janones','Guilherme Lopes / Ayrton','M1'],
+     ['Criar o SKU de snapshot no BCAP com valor zero e mapear na aplicação','Janones / Guilherme Soares','M3'],
+     ['Implementar a exportação de dados em PDF e JSON','Diogo / time Binário · semana seguinte','M2'],
+     ['Investigar a divergência de duas horas nos volumes','Guilherme Soares / time Binário','M4'],
+     ['Revisar SKUs e recursos ainda não mapeados/cobrados (S3/Object Storage e outros)','Diogo / times Binário e Algar','M3'],
+     ['Verificar o status contratual e retornar ao Emerson','Diogo / Cassio / Ari','']
+   ],
+   riscos:[
+     ['São Paulo DR sem os componentes de Kubernetes necessários para o deploy.','Daniel documenta o procedimento e confirma a estimativa em 27/11.'],
+     ['Possível divergência de horas em volumes de outros clientes.','Binário investiga causa, abrangência e impacto.']
+   ],
+   obs:'Registrado a partir da ata de 26/11/2026. Próximo marco: São Paulo DR e Trusted Dashboard em 27/11, SSO Sul/Nordeste, grants de snapshot, SKU de snapshot, acesso ao Mesa TI e divergência de horas.'
+ },
  { data:'2026-11-24', titulo:'Checkpoint: cliente RUFF, certificado, faturamento, snapshot e Blazon', duracao:'45 min',
    participantes:[['Diogo Lerison','binario'],['Guilherme Soares','binario'],['Julis Rimet Laini Oliveira','algar'],['Daniel Prado Pereira Lima','algar'],['Emerson Alexandre de Paulo','algar'],['Jessica Thais Weiss Block','algar'],['Gabriela Marchente Pacheco','algar']],
    decisoes:[

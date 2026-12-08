@@ -4,7 +4,7 @@
 <Name>Projeto Algar - BCAPI BC Billing</Name>
 <Title>Projeto Algar · BCAPI | BC Billing</Title>
 <Company>Binário Cloud</Company><Author>Wagner Bento Felix</Author>
-<CreationDate>2026-12-08T14:32:22</CreationDate><LastSaved>2026-12-08T14:32:22</LastSaved>
+<CreationDate>2026-12-08T15:02:27</CreationDate><LastSaved>2026-12-08T15:02:27</LastSaved>
 <ScheduleFromStart>1</ScheduleFromStart>
 <StartDate>2026-10-05T08:00:00</StartDate><FinishDate>2026-12-11T17:00:00</FinishDate>
 <CalendarUID>1</CalendarUID><DefaultStartTime>08:00:00</DefaultStartTime><DefaultFinishTime>17:00:00</DefaultFinishTime>
@@ -365,7 +365,7 @@ Origem: atividade definida no planejamento
 Comentário: Responsável: Glauberson</Notes>
 </Task>
 <Task>
-<UID>21</UID><ID>21</ID><Name>Ajustes Mesa TI</Name><Type>1</Type>
+<UID>21</UID><ID>21</ID><Name>Integração Mesa TI / Blazon</Name><Type>1</Type>
 <OutlineNumber>2.12</OutlineNumber><OutlineLevel>2</OutlineLevel>
 <Start>2026-10-30T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT232H0M0S</Duration><DurationFormat>7</DurationFormat>
@@ -553,7 +553,7 @@ Comentário: Responsável: Algar Deve ocorrer após a validação do SSO produti
 <Start>2026-10-07T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT360H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>1</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>55</PercentComplete>
+<PercentComplete>60</PercentComplete>
 <Notes></Notes>
 </Task>
 <Task>
@@ -715,13 +715,14 @@ Comentário: Verificar se recursos como S3/Object Storage e outros serviços dis
 <Start>2026-11-30T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT80H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>0</PercentComplete>
+<PercentComplete>10</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-11-30T08:00:00</ConstraintDate>
+<ActualStart>2026-11-30T08:00:00</ActualStart>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Binário</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Guilherme Lopes</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Não iniciado</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Planejamento</Value></ExtendedAttribute>
 <Notes>Responsável: Binário · Guilherme Lopes
-Status no painel: Não iniciado
+Status no painel: Planejamento
 Origem: atividade definida no planejamento</Notes>
 </Task>
 <Task>
@@ -730,13 +731,14 @@ Origem: atividade definida no planejamento</Notes>
 <Start>2026-11-30T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT80H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>0</PercentComplete>
+<PercentComplete>50</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-11-30T08:00:00</ConstraintDate>
+<ActualStart>2026-11-30T08:00:00</ActualStart>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Binário</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Guilherme Soares</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Não iniciado</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em andamento</Value></ExtendedAttribute>
 <Notes>Responsável: Binário · Guilherme Soares
-Status no painel: Não iniciado
+Status no painel: Em andamento
 Origem: atividade definida no planejamento</Notes>
 </Task>
 <Task>
@@ -745,7 +747,7 @@ Origem: atividade definida no planejamento</Notes>
 <Start>2026-10-05T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT376H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>1</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>95</PercentComplete>
+<PercentComplete>98</PercentComplete>
 <Notes></Notes>
 </Task>
 <Task>
@@ -913,14 +915,15 @@ Origem: atividade definida no planejamento</Notes>
 <Start>2026-10-22T08:00:00</Start><Finish>2026-11-13T17:00:00</Finish>
 <Duration>PT128H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>50</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-10-22T08:00:00</ConstraintDate>
 <ActualStart>2026-10-22T08:00:00</ActualStart>
+<ActualFinish>2026-11-13T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Binário</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Guilherme Soares</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em andamento</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Binário · Guilherme Soares
-Status no painel: Em andamento
+Status no painel: Concluído
 Origem: atividade definida no planejamento</Notes>
 </Task>
 <Task>
@@ -946,14 +949,15 @@ Origem: atividade definida no planejamento</Notes>
 <Start>2026-10-22T08:00:00</Start><Finish>2026-11-13T17:00:00</Finish>
 <Duration>PT128H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>50</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-10-22T08:00:00</ConstraintDate>
 <ActualStart>2026-10-22T08:00:00</ActualStart>
+<ActualFinish>2026-11-13T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Binário</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Guilherme Soares</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em andamento</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Binário · Guilherme Soares
-Status no painel: Em andamento
+Status no painel: Concluído
 Origem: atividade definida no planejamento</Notes>
 </Task>
 <Task>
@@ -1100,8 +1104,25 @@ Origem: atividade definida no planejamento
 Comentário: Testar autenticação, rota de rede, endpoint, porta e acesso às tabelas necessárias após a liberação da Canonical.</Notes>
 </Task>
 <Task>
-<UID>65</UID><ID>65</ID><Name>Disponibilização da Calculadora</Name><Type>1</Type>
+<UID>65</UID><ID>65</ID><Name>Inclusão das Novas regiões no Trusted_Dashboard</Name><Type>1</Type>
 <OutlineNumber>5.21</OutlineNumber><OutlineLevel>2</OutlineLevel>
+<Start>2026-12-04T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
+<Duration>PT48H0M0S</Duration><DurationFormat>7</DurationFormat>
+<Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
+<PercentComplete>50</PercentComplete>
+<ConstraintType>4</ConstraintType><ConstraintDate>2026-12-04T08:00:00</ConstraintDate>
+<ActualStart>2026-12-04T08:00:00</ActualStart>
+<ExtendedAttribute><FieldID>188743731</FieldID><Value>Algar</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743734</FieldID><Value>Daniel Lima</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em andamento</Value></ExtendedAttribute>
+<Notes>Responsável: Algar · Daniel Lima
+Status no painel: Em andamento
+Origem: atividade definida no planejamento
+Comentário: Responsável: Daniel Lima</Notes>
+</Task>
+<Task>
+<UID>66</UID><ID>66</ID><Name>Disponibilização da Calculadora</Name><Type>1</Type>
+<OutlineNumber>5.22</OutlineNumber><OutlineLevel>2</OutlineLevel>
 <Start>2026-10-05T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT376H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
@@ -1189,6 +1210,7 @@ Sem datas no ClickUp: usadas as datas do marco</Notes>
 <Assignment><UID>64</UID><TaskUID>62</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units><Start>2026-10-30T08:00:00</Start><Finish>2026-11-19T17:00:00</Finish><Work>PT112H0M0S</Work></Assignment>
 <Assignment><UID>65</UID><TaskUID>63</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units><Start>2026-10-30T08:00:00</Start><Finish>2026-12-03T17:00:00</Finish><Work>PT184H0M0S</Work></Assignment>
 <Assignment><UID>66</UID><TaskUID>64</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units><Start>2026-11-23T08:00:00</Start><Finish>2026-11-27T17:00:00</Finish><Work>PT40H0M0S</Work></Assignment>
-<Assignment><UID>67</UID><TaskUID>65</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units><Start>2026-10-05T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish><Work>PT376H0M0S</Work></Assignment>
+<Assignment><UID>67</UID><TaskUID>65</TaskUID><ResourceUID>2</ResourceUID><Units>1</Units><Start>2026-12-04T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish><Work>PT48H0M0S</Work></Assignment>
+<Assignment><UID>68</UID><TaskUID>66</TaskUID><ResourceUID>1</ResourceUID><Units>1</Units><Start>2026-10-05T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish><Work>PT376H0M0S</Work></Assignment>
 </Assignments>
 </Project>

@@ -4,7 +4,7 @@
 <Name>Projeto Algar - BCAPI BC Billing</Name>
 <Title>Projeto Algar · BCAPI | BC Billing</Title>
 <Company>Binário Cloud</Company><Author>Wagner Bento Felix</Author>
-<CreationDate>2026-12-15T15:02:28</CreationDate><LastSaved>2026-12-15T15:02:28</LastSaved>
+<CreationDate>2026-12-15T15:32:38</CreationDate><LastSaved>2026-12-15T15:32:38</LastSaved>
 <ScheduleFromStart>1</ScheduleFromStart>
 <StartDate>2026-10-05T08:00:00</StartDate><FinishDate>2026-12-29T17:00:00</FinishDate>
 <CalendarUID>1</CalendarUID><DefaultStartTime>08:00:00</DefaultStartTime><DefaultFinishTime>17:00:00</DefaultFinishTime>
@@ -460,7 +460,7 @@ Comentário: Registrar plano, rollback, janela e responsáveis antes da mudança
 <Start>2026-10-07T08:00:00</Start><Finish>2026-12-14T17:00:00</Finish>
 <Duration>PT368H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>1</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>60</PercentComplete>
+<PercentComplete>70</PercentComplete>
 <Notes></Notes>
 </Task>
 <Task>
@@ -487,14 +487,15 @@ Comentário: sandbox --&gt; https://sandbox-billing.cloudalgar.com.br/api/openst
 <Start>2026-10-07T08:00:00</Start><Finish>2026-12-14T17:00:00</Finish>
 <Duration>PT368H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>50</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-10-07T08:00:00</ConstraintDate>
 <ActualStart>2026-10-07T08:00:00</ActualStart>
+<ActualFinish>2026-12-14T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Algar</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Algar</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em andamento</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Algar · Algar
-Status no painel: Em andamento
+Status no painel: Concluído
 Origem: atividade definida no planejamento
 Comentário: Responsável: Algar Infraestrutura, VIP e DNS já foram disponibilizados; falta validar o acesso produtivo e certificado.</Notes>
 </Task>

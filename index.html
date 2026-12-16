@@ -822,6 +822,42 @@ const PROPOSTA = {
 const PROXIMOS_PASSOS = [];
 
 const REUNIOES = [
+ { data:'2026-12-15', titulo:'Checkpoint técnico: RDM, OpenStack, Identity Hub e Mesa TI', duracao:'55 min',
+   participantes:[['Diogo Lerison','binario'],['Guilherme Lopes','binario'],['Joab de Araújo Silva','binario'],['Emerson Alexandre de Paulo','algar'],['Gabriela Marchente Pacheco','algar'],['Gabriel Borges Cabral','algar'],['Murillo Medeiros','algar'],['Julis Rimet Laini Oliveira','algar'],['Leandro Jacy Pereira Borba','algar'],['Luiz Gustavo de Franca Chaves','algar']],
+   decisoes:[
+     ['Retomar as validações do OpenStack e do Identity Hub somente após a execução e confirmação da RDM de 15/12.','Joab / Daniel'],
+     ['Considerar o SSO do Mesa TI tecnicamente homologado; falta apenas a configuração organizacional dos papéis no Blazon.','Julis / Leandro'],
+     ['Manter o acompanhamento diário das validações até fechar as pendências de OpenStack e Identity Hub.','Binário / Algar'],
+     ['Realizar checkpoint em 16/12/2026, às 10h30, para consolidar o resultado da RDM e os próximos passos.','Diogo'],
+     ['Preparar o repasse a Priscila e Wagner antes das férias de Diogo, para dar continuidade às tratativas.','Diogo']
+   ],
+   pontos:[
+     'O contrato foi finalizado após as rodadas de negociação e a revisão jurídica.',
+     'O rollback da RDM do fim de semana impediu as validações planejadas. Os testes serão retomados após a RDM prevista para a noite de 15/12.',
+     'São Paulo e Uberlândia: o apontamento está configurado no OpenStack, mas o Keystone ainda não redireciona corretamente, com indício de problema no Apache. É a prioridade imediata.',
+     'Sul e Fortaleza: o apontamento está funcional, mas o Trusted Dashboard precisa ser regularizado no ambiente Canonical.',
+     'O Identity Hub ainda não está apontado de forma completa para todos os componentes, o que impede visualizar o painel de consumo por inteiro.',
+     'O usuário de validação do Diogo foi criado sem CNPJ associado: não acessa o Portal Empresas, comportamento esperado e não um erro de autenticação.',
+     'SSO do Mesa TI validado ao vivo com os dois perfis: administrador (Julis) e usuário (Gabriela). O provisionamento definitivo será feito só por papéis do Blazon.',
+     'Diogo entra de férias na última semana de dezembro e retorna em 18/01/2027. Priscila e Wagner acompanham reuniões, pendências e tratativas nesse período.',
+     'A Matriz RACI está em validação interna, aguardando o aceite do time de suporte/sustentação antes do envio à Algar.'
+   ],
+   pendencias:[
+     ['Executar a RDM e liberar o ambiente para novas validações','Daniel Lima · noite de 15/12','M1'],
+     ['Validar São Paulo e Uberlândia após a RDM (redirecionamento do Keystone, apontamento do Identity Hub e acesso ao painel de consumo)','Joab / Daniel / Luiz · após a RDM','M1'],
+     ['Validar Sul e Fortaleza, revisando o Trusted Dashboard e as particularidades do ambiente Canonical','Joab / Daniel · antes do aceite final','M4'],
+     ['Validar o redirecionamento, a visualização dos projetos e o acesso às regiões no Portal B2B após a RDM','Luiz / Joab','M2'],
+     ['Definir os papéis que receberão MESA_TI_ADMINISTRADOR e MESA_TI_USER, evitando concessões excessivas','Julis / Leandro / William Segato','M1'],
+     ['Manter Julis como administrador e Gabriela como usuário até 16/12; remover após a homologação e ativar o provisionamento via Blazon','Leandro · até 16/12','M1'],
+     ['Realizar o checkpoint do projeto para revisar RDM, OpenStack, Identity Hub e Mesa TI','Diogo · 16/12 às 10h30','M1'],
+     ['Obter o aceite do time de suporte/sustentação e enviar a Matriz RACI consolidada à Algar','Diogo / Sustentação Binário','']
+   ],
+   riscos:[
+     ['As validações de São Paulo e Uberlândia só avançam depois da RDM da noite de 15/12; se ela não for confirmada, o cronograma do SSO fica travado.','Acompanhamento diário até o fechamento; checkpoint de 16/12 às 10h30.'],
+     ['Ao associar um acesso a um papel com muitos integrantes, todos os usuários desse papel recebem a permissão automaticamente.','Restringir os papéis do Blazon ao mínimo necessário antes da homologação final.']
+   ],
+   obs:'Registrado a partir da ata de 15/12/2026. Próximo marco: checkpoint de 16/12/2026, às 10h30, para consolidar o resultado da RDM.'
+ },
  { data:'2026-12-14', titulo:'Alinhamento de apontamentos: Portal B2B, SSO/Identity Hub e change do OpenStack', duracao:'44 min',
    participantes:[['Diogo Lerison','binario'],['Joab de Araújo Silva','binario'],['Emerson Alexandre de Paulo','algar'],['Gabriel Borges Cabral','algar'],['Luiz Gustavo de Franca Chaves','algar'],['Murillo Medeiros','algar'],['Daniel Prado Pereira Lima','algar']],
    decisoes:[

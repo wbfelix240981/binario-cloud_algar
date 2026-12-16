@@ -4,7 +4,7 @@
 <Name>Projeto Algar - BCAPI BC Billing</Name>
 <Title>Projeto Algar · BCAPI | BC Billing</Title>
 <Company>Binário Cloud</Company><Author>Wagner Bento Felix</Author>
-<CreationDate>2026-12-16T13:32:25</CreationDate><LastSaved>2026-12-16T13:32:25</LastSaved>
+<CreationDate>2026-12-16T14:02:32</CreationDate><LastSaved>2026-12-16T14:02:32</LastSaved>
 <ScheduleFromStart>1</ScheduleFromStart>
 <StartDate>2026-10-05T08:00:00</StartDate><FinishDate>2026-12-29T17:00:00</FinishDate>
 <CalendarUID>1</CalendarUID><DefaultStartTime>08:00:00</DefaultStartTime><DefaultFinishTime>17:00:00</DefaultFinishTime>
@@ -166,7 +166,7 @@ Comentário: Aguardando retorno Emerson / Julis / Produtos · Responsável: Emer
 <Start>2026-10-05T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT376H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>1</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>94</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <Notes></Notes>
 </Task>
 <Task>
@@ -265,14 +265,15 @@ Comentário: trusted_dashboard = · Responsável: Daniel Prado</Notes>
 <Start>2026-10-16T08:00:00</Start><Finish>2026-12-07T17:00:00</Finish>
 <Duration>PT280H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>50</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-10-16T08:00:00</ConstraintDate>
 <ActualStart>2026-10-16T08:00:00</ActualStart>
+<ActualFinish>2026-12-07T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Algar</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Daniel Prado</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em andamento</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Algar · Daniel Prado
-Status no painel: Em andamento
+Status no painel: Concluído
 Origem: atividade definida no planejamento
 Comentário: ja realizado nas novas regiões Necessario ajuste em SP e Uberlandia, Responsável: Daniel Prado Consolidar IdP, mapping de grupos/projetos/roles e preparar o fluxo para validação produtiva.</Notes>
 </Task>
@@ -282,14 +283,15 @@ Comentário: ja realizado nas novas regiões Necessario ajuste em SP e Uberlandi
 <Start>2026-12-07T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT40H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>75</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-12-07T08:00:00</ConstraintDate>
 <ActualStart>2026-12-07T08:00:00</ActualStart>
+<ActualFinish>2026-12-11T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Binário</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Joab de Araújo Silva</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em revisão</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Binário · Joab de Araújo Silva
-Status no painel: Em revisão
+Status no painel: Concluído
 Origem: atividade definida no planejamento
 Comentário: O sandbox já deixou de ser o foco. O teste deve validar login, JWT, projetos e roles em região já integrada ao Identity Hub.</Notes>
 </Task>
@@ -299,14 +301,15 @@ Comentário: O sandbox já deixou de ser o foco. O teste deve validar login, JWT
 <Start>2026-12-07T08:00:00</Start><Finish>2026-12-11T17:00:00</Finish>
 <Duration>PT40H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>75</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-12-07T08:00:00</ConstraintDate>
 <ActualStart>2026-12-07T08:00:00</ActualStart>
+<ActualFinish>2026-12-11T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Binário</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Joab de Araújo Silva</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em revisão</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Binário · Joab de Araújo Silva
-Status no painel: Em revisão
+Status no painel: Concluído
 Origem: atividade definida no planejamento
 Comentário: Testar MFA, expiração de token, remoção de usuário e perda de permissões.</Notes>
 </Task>
@@ -460,7 +463,7 @@ Comentário: Registrar plano, rollback, janela e responsáveis antes da mudança
 <Start>2026-10-07T08:00:00</Start><Finish>2026-12-14T17:00:00</Finish>
 <Duration>PT368H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>1</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>70</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <Notes></Notes>
 </Task>
 <Task>
@@ -523,13 +526,15 @@ Comentário: Role Financeiro existente.</Notes>
 <Start>2026-10-27T08:00:00</Start><Finish>2026-12-14T17:00:00</Finish>
 <Duration>PT264H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>0</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-10-27T08:00:00</ConstraintDate>
+<ActualStart>2026-10-27T08:00:00</ActualStart>
+<ActualFinish>2026-12-14T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Binário</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Diogo Lerison / Joab de Araújo Silva</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Não iniciado</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Binário · Diogo Lerison / Joab de Araújo Silva
-Status no painel: Não iniciado
+Status no painel: Concluído
 Origem: atividade definida no planejamento
 Comentário: Validar redirect, autenticação, role financeiro, projetos e acesso ao painel de consumo.</Notes>
 </Task>
@@ -539,14 +544,15 @@ Comentário: Validar redirect, autenticação, role financeiro, projetos e acess
 <Start>2026-10-29T08:00:00</Start><Finish>2026-12-14T17:00:00</Finish>
 <Duration>PT248H0M0S</Duration><DurationFormat>7</DurationFormat>
 <Summary>0</Summary><Milestone>0</Milestone><Manual>0</Manual>
-<PercentComplete>50</PercentComplete>
+<PercentComplete>100</PercentComplete>
 <ConstraintType>4</ConstraintType><ConstraintDate>2026-10-29T08:00:00</ConstraintDate>
 <ActualStart>2026-10-29T08:00:00</ActualStart>
+<ActualFinish>2026-12-14T17:00:00</ActualFinish>
 <ExtendedAttribute><FieldID>188743731</FieldID><Value>Algar</Value></ExtendedAttribute>
 <ExtendedAttribute><FieldID>188743734</FieldID><Value>Algar</Value></ExtendedAttribute>
-<ExtendedAttribute><FieldID>188743737</FieldID><Value>Em andamento</Value></ExtendedAttribute>
+<ExtendedAttribute><FieldID>188743737</FieldID><Value>Concluído</Value></ExtendedAttribute>
 <Notes>Responsável: Algar · Algar
-Status no painel: Em andamento
+Status no painel: Concluído
 Origem: atividade definida no planejamento
 Comentário: Responsável: Algar Deve ocorrer após a validação do SSO produtivo e da migração para o Identity Hub.</Notes>
 </Task>

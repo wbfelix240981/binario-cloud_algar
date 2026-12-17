@@ -822,6 +822,39 @@ const PROPOSTA = {
 const PROXIMOS_PASSOS = [];
 
 const REUNIOES = [
+ { data:'2026-12-16', titulo:'Checkpoint: ajustes do Identity Hub e Keystone, role financeira e regiões Canonical', duracao:'1h 22 min',
+   participantes:[['Diogo Lerison','binario'],['Joab de Araújo Silva','binario'],['Daniel Prado Pereira Lima','algar'],['Emerson Alexandre de Paulo','algar'],['Jessica Thais Weiss Block','algar'],['Gabriela Marchente Pacheco','algar'],['Gabriel Borges Cabral','algar'],['Murillo Medeiros','algar'],['Julis Rimet Laini Oliveira','algar'],['Luiz Gustavo de Franca Chaves','algar'],['Flavio Roberto Janones de Sousa','algar']],
+   decisoes:[
+     ['Subir o SSO em produção mantendo o acesso direto via Keystone em paralelo, sem prazo definido para retirá-lo.','Joab'],
+     ['Resolver a role financeira sem abrir change, pois não há impacto nem reinício de serviços no período de freeze.','Daniel / Joab'],
+     ['O grupo member do OpenStack passa a ter também a role financeira (visão de consumo); o script de reconciliação de grupos será ajustado para os novos deploys.','Daniel'],
+     ['Tratar as regiões Canonical (Fortaleza e Porto Alegre) com apoio da O2, sem prazo confirmado pela Canonical.','Daniel'],
+     ['Não conectar ao OpenStack, neste primeiro momento, o perfil financeiro do Portal B2B (boletos).','Algar / Binário']
+   ],
+   pontos:[
+     'A minuta foi resolvida e o contrato segue para assinatura.',
+     'A integração do Blazon com o Mesa TI foi finalizada e validada; questões de segurança seguem em alinhamento interno na Algar (Julis).',
+     'Após a nova RDM da noite de 15/12, Joab retomou os testes: a navegação entre regiões no painel de consumo está funcionando.',
+     'O usuário de teste não tinha a role financeira, e o menu de consumo só aparece para quem a possui. Ao final da reunião, Daniel atribuiu a role no Keycloak e a visão de consumo apareceu no teste local.',
+     'A role financeira existe no OpenStack e no Keycloak com o mesmo nome, mas são entidades distintas, o que causou mistura de papéis.',
+     'Fortaleza e Porto Alegre (Canonical) ainda precisam de um segundo trust/dashboard. Daniel abriu chamado na Canonical, sem SLA, e vai acionar Rodrigo, da O2.',
+     'Pelo menos um cliente já usa a autenticação direta via Keystone; ela só será retirada depois de resolvida a role financeira.',
+     'Pós-reunião: a Binário subiu os ajustes para produção às 13h06, e a role Financeiro foi aplicada nas duas regiões às 15h52.'
+   ],
+   pendencias:[
+     ['Validar a visão de consumo via SSO em produção com a role financeira','Daniel / Joab','M1'],
+     ['Validar o painel de consumo com um usuário de ambiente que tenha consumo e sinalizar qualquer falha à Binário','Emerson / Flavio / Daniel (Algar)','M1'],
+     ['Manter SSO e Keystone direto em paralelo até concluir a validação da role financeira','Joab','M2'],
+     ['Ajustar o script de reconciliação de grupos do OpenStack para os novos deploys','Daniel · homologado em 16/12','M1'],
+     ['Acionar Rodrigo (O2) e acompanhar o chamado da Canonical para o segundo trust/dashboard em Fortaleza e Porto Alegre','Daniel','M4'],
+     ['Alinhar as questões de segurança do Blazon e do Mesa TI com o time de segurança da Algar','Julis','']
+   ],
+   riscos:[
+     ['O chamado na Canonical não tem SLA confirmado, o que pode atrasar Fortaleza e Porto Alegre.','Apoio da O2 e consulta ao account manager da Canonical.'],
+     ['O usuário de teste não tem consumo nem fatura, então a validação completa depende de a Algar testar com um usuário real.','Emerson, Flavio e Daniel validam com usuário de ambiente com consumo.']
+   ],
+   obs:'Registrado a partir da ata de 16/12/2026, incluindo as atualizações pós-reunião (seção 9). Próximo marco: validação pela Algar do painel de consumo com usuário que tenha consumo.'
+ },
  { data:'2026-12-15', titulo:'Checkpoint técnico: RDM, OpenStack, Identity Hub e Mesa TI', duracao:'55 min',
    participantes:[['Diogo Lerison','binario'],['Guilherme Lopes','binario'],['Joab de Araújo Silva','binario'],['Emerson Alexandre de Paulo','algar'],['Gabriela Marchente Pacheco','algar'],['Gabriel Borges Cabral','algar'],['Murillo Medeiros','algar'],['Julis Rimet Laini Oliveira','algar'],['Leandro Jacy Pereira Borba','algar'],['Luiz Gustavo de Franca Chaves','algar']],
    decisoes:[

@@ -822,6 +822,38 @@ const PROPOSTA = {
 const PROXIMOS_PASSOS = [];
 
 const REUNIOES = [
+ { data:'2026-12-22', titulo:'Checkpoint: pendências técnicas, faturamento, integrações e encerramento', duracao:'',
+   participantes:[['Diogo Lerison','binario'],['Priscila Soterio','binario'],['Joab de Araújo Silva','binario'],['Emerson Alexandre de Paulo','algar'],['Julis Rimet Laini Oliveira','algar'],['Flavio Roberto Janones de Sousa','algar']],
+   decisoes:[
+     ['Manter a calculadora oculta até a validação final da Algar (ocultação já feita por Joab); Emerson revalida com prioridade, buscando liberar antes do recesso.','Emerson / Joab'],
+     ['Manter Janones como aprovador dos pedidos de acesso no Blazon.','Algar'],
+     ['Para Porto Alegre e Fortaleza, o caminho preferencial continua sendo uma configuração suportada e persistente do Trusted Dashboard via Juju; nenhuma alternativa customizada foi aprovada.','Binário / Algar'],
+     ['As frentes de relatório de VMs e de monitoramento de chamados no Jira (Fase 2) começam no início de 2027, com Wagner e Priscila no acompanhamento.','Cássio / Ari / Tiago / Wagner / Priscila']
+   ],
+   pontos:[
+     'O foco está nas pendências que ainda impedem o encerramento integral do projeto e a emissão do TEP.',
+     'No sobreuso, o valor de dezembro ficou abaixo de novembro, mas dentro da média histórica. Parte da variação pode vir da diferença de dias do período e de clientes que reduziram ou redimensionaram o consumo no fim do ano.',
+     'Janones identificou casos com intervalos de horas inconsistentes e vai compartilhar as evidências para análise técnica.',
+     'A Mesa TI tem dois perfis: administrador (edita integrações) e usuário (visualização). O usuário compartilhado com Emerson e Janones está no perfil de administrador.',
+     'O acesso da Mesa TI e o da página de consumo/BC API são sistemas distintos; o comportamento do usuário entre os dois será validado internamente.',
+     'O SSO da Mesa TI com o Blazon está validado tecnicamente. Os papéis definitivos seguem pendentes: Julis escalou para Felipe, coordenador de Segurança, que designou um analista.',
+     'Sunbeam (Porto Alegre e Fortaleza): não há procedimento validado para o Trusted Dashboard via Juju, e as alternativas avaliadas trazem riscos de autenticação e de experiência do usuário. A restrição também pesa na futura integração com o CMP.',
+     'As informações de SO/imagem (por exemplo, Windows com SQL Server) deixaram de aparecer após a mudança de layout. A Algar pediu a volta delas, e também da memória, na tela de consumo e na Mesa TI.'
+   ],
+   pendencias:[
+     ['Compartilhar as evidências das anomalias de bilhetagem, com período, projeto e casos divergentes','Janones · antes do fechamento do faturamento',''],
+     ['Revalidar internamente a calculadora para decidir a liberação da visualização','Emerson / Algar · antes do recesso','M4'],
+     ['Concluir a configuração dos papéis de acesso no Blazon','Segurança Algar / Julis · aguardando retorno','M1'],
+     ['Retomar a definição técnica das novas regiões e da autenticação Sunbeam com Daniel','Binário / Algar · próxima reunião técnica','M4'],
+     ['Avaliar a volta de SO/imagem e memória nas telas de consumo e na Mesa TI','Diogo / Desenvolvimento · a definir','M3'],
+     ['Dar continuidade às frentes de relatório de VMs e monitoramento de chamados no Jira','Cássio / Ari / Tiago / Wagner / Priscila · início de 2027','Fase 2']
+   ],
+   riscos:[
+     ['Sem procedimento validado para o Trusted Dashboard no Sunbeam, Porto Alegre e Fortaleza seguem sem solução aprovada, o que trava o encerramento do M4 e a emissão do TEP.','Retomar com Daniel e os times envolvidos na próxima reunião técnica.'],
+     ['Se a calculadora não for liberada antes do recesso, pode haver impacto no fechamento do ano.','Emerson revalida com prioridade.']
+   ],
+   obs:'Registrado a partir da ata de 22/12/2026. A ata não informa a duração. Próximo checkpoint: 29/12/2026.'
+ },
  { data:'2026-12-16', titulo:'Checkpoint: ajustes do Identity Hub e Keystone, role financeira e regiões Canonical', duracao:'1h 22 min',
    participantes:[['Diogo Lerison','binario'],['Joab de Araújo Silva','binario'],['Daniel Prado Pereira Lima','algar'],['Emerson Alexandre de Paulo','algar'],['Jessica Thais Weiss Block','algar'],['Gabriela Marchente Pacheco','algar'],['Gabriel Borges Cabral','algar'],['Murillo Medeiros','algar'],['Julis Rimet Laini Oliveira','algar'],['Luiz Gustavo de Franca Chaves','algar'],['Flavio Roberto Janones de Sousa','algar']],
    decisoes:[
